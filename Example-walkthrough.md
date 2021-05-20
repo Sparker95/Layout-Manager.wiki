@@ -78,3 +78,6 @@ private _buttonRight = ["Button Right", _dlg, "RscButton"] call _createControl;
 [_central, false] call LM_fnc_drawGrid;
 [_bottomBar, false] call LM_fnc_drawGrid;
 ```
+9. That's it! The GUI without the debugging grids looks like this:
+
+![GuiNoGrid](https://raw.githubusercontent.com/Sparker95/Layout-Manager/master/docs/exampleNoGrid.png)
