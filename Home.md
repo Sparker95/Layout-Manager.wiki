@@ -2,6 +2,19 @@
 
 **Layout** is the key component which performs all the sizing operations. Layout has **cells**, and each cell might have **content** assigned to it. You can assign a control (`ctrlCreate`) or another layout as content of a cell.
 
+# Layout functionality
+
+- Horisontal and vertical positioning and sizing rules work similar.
+
+## Column and row size
+
+- Absolute size - fixed size, uses absolute UI coordinates.
+- Relative size - elements have size proportional to the weight of each element. For instance, relative sizes 1, 1, 1 produce equal elements. 1, 1, 2 produce two equal elements and third element which is twice bigger than the other two.
+
+In the example
+
+![123](https://raw.githubusercontent.com/Sparker95/Layout-Manager/master/docs/columnSizes.png)
+
 # Function overview
 
 - `LM_fnc_createGridLayout` creates the layout:
